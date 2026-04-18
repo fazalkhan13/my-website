@@ -1,0 +1,72 @@
+<head>
+    <title>For You ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: Arial;
+            background: black;
+            color: white;
+        }
+
+        h1 {
+            margin-top: 50px;
+            color: pink;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: pink;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .message {
+            display: none;
+            font-size: 22px;
+            margin-top: 20px;
+            color: lightpink;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>alfi ye tere vaste ❤️</h1>
+
+    <!-- Yaha apni GF ki photo daalo -->
+    
+
+    <br>
+
+    <button onclick="showLove()">Click Me 💌</button>
+
+    <div class="message" id="msg">
+        You are my everything ❤️🥺<br>
+        I love you forever 💖
+    </div>
+
+    <!-- Music -->
+    <img src="cat.jpg">
+<audio id="music" src="sitaare.mp3"></audio>
+
+
+    <script>
+function showLove() {
+    document.getElementById("msg").style.display = "block";
+    document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
